@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>טיול מחלקת הגנה מיצד 🔥 תמוז תשפ"ז</title>
+<meta name="description" content="הטיול של השנה! מחלקת הגנה מיצד יוצאת לדרך — ים, ג'יפים, וילה מפנקת והפתעות מטורפות. תמוז תשפ\"ז." />
+<meta name="theme-color" content="#0a0118" />
+<meta property="og:title" content="טיול מחלקת הגנה מיצד 🔥" />
+<meta property="og:description" content="הטיול של השנה! ים, ג'יפים, וילה והפתעות מטורפות. תמוז תשפ\"ז" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&family=Rubik+Mono+One&family=Secular+One&display=swap" rel="stylesheet" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== INTRO / LOADER ===== -->
+<div id="intro">
+  <div class="intro-inner">
+    <div class="intro-spark">🔥</div>
+    <h1 class="intro-title">מחלקת הגנה מיצד</h1>
+    <p class="intro-sub">מכינים את הטיול של השנה…</p>
+    <button id="enterBtn">כנסו לחגיגה ⚡</button>
+  </div>
+</div>
+
+<!-- ===== ANIMATED BACKGROUND ===== -->
+<canvas id="fx"></canvas>
+<div class="sun"></div>
+<div class="grid-floor"></div>
+<div class="palms">
+  <span class="palm palm-l">🌴</span>
+  <span class="palm palm-r">🌴</span>
+</div>
+
+<!-- ===== AUDIO ===== -->
+<button id="music" title="מוזיקה" aria-label="הפעל מוזיקה">🔇</button>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <div class="badge-ring">
+    <p class="kicker">⚡ הטיול של השנה ⚡</p>
+    <h1 class="mega">
+      <span class="word w1">טיול</span>
+      <span class="word w2">מחלקת הגנה</span>
+      <span class="word w3">מיצד</span>
+    </h1>
+    <p class="date-tag">תמוז · תשפ"ז · יום ראשון י"ג תמוז</p>
+    <div class="cta-row">
+      <a href="#timeline" class="btn btn-primary">📅 הלו"ז המלא</a>
+      <a href="#pack" class="btn btn-ghost">🎒 מה להביא</a>
+    </div>
+  </div>
+  <div class="scroll-hint">גללו למטה ↓</div>
+</header>
+
+<!-- ===== COUNTDOWN ===== -->
+<section class="countdown-sec reveal">
+  <h2 class="sec-title">🚀 הספירה לאחור ליציאה</h2>
+  <p class="count-sub">יציאה ממיצד · 8:00 בדיוק (אחרי שחרית)</p>
+  <div class="countdown" id="countdown">
+    <div class="cd-box"><span id="cd-days">--</span><label>ימים</label></div>
+    <div class="cd-box"><span id="cd-hours">--</span><label>שעות</label></div>
+    <div class="cd-box"><span id="cd-min">--</span><label>דקות</label></div>
+    <div class="cd-box"><span id="cd-sec">--</span><label>שניות</label></div>
+  </div>
+</section>
+
+<!-- ===== HYPE STATS ===== -->
+<section class="stats reveal">
+  <div class="stat"><span class="num" data-to="2">0</span><label>ימים מטורפים</label></div>
+  <div class="stat"><span class="num" data-to="12">0</span><label>אטרקציות</label></div>
+  <div class="stat"><span class="num" data-to="100" data-suf="%">0</span><label>כיף</label></div>
+  <div class="stat"><span class="num" data-to="1">0</span><label>הפתעה ענקית</label></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section class="timeline-sec" id="timeline">
+  <h2 class="sec-title reveal">🗺️ הלו"ז המלא</h2>
+
+  <div class="day-tabs reveal">
+    <button class="day-tab active" data-day="1">🔥 יום ראשון</button>
+    <button class="day-tab" data-day="2">⚡ יום שני</button>
+  </div>
+
+  <!-- DAY 1 -->
+  <div class="day-panel active" data-day="1">
+    <ol class="timeline">
+      <li class="tl-item reveal"><span class="tl-icon">🕗</span><div class="tl-card"><span class="tl-time">8:00 בדיוק!</span><h3>יציאה ממיצד</h3><p>בשיירה של ג'יפים, מיד אחרי תפילת שחרית. בלי איחורים! 🚙💨</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🍳</span><div class="tl-card"><h3>ארוחת בוקר בארץ המעיינות</h3><p>פתיחה מפנקת בבקעה — אוכלים טוב ומתדלקים לדרך.</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🌊</span><div class="tl-card"><h3>אטרקציות ימיות מטורפות בעין גב</h3><p>הכנרת על כל הקטע — אקסטרים, מים ואדרנלין! 🏄</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🏝️</span><div class="tl-card"><h3>וילה מפנקת בחד נס</h3><p>מתחם ענק: בריכה · משחקייה · ג'קוזי · סאונה ועוד. צ'יל ברמות. 💦</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🥗</span><div class="tl-card"><h3>ארוחת צהריים קלילה</h3><p>טעימה, רגועה, בדיוק כמה שצריך.</p></div></li>
+      <li class="tl-item reveal mystery"><span class="tl-icon">🎁</span><div class="tl-card"><h3>תוכנית מיוחדת בהפתעה!!</h3><p>בערב מחכה לכם משהו ש<b>אסור לפספס</b>. יש למה לחכות… 🤫✨</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🐟</span><div class="tl-card"><h3>מנגל דגים מיוחד לסיום</h3><p>סוגרים את היום עם על האש על הכנרת. 🔥</p></div></li>
+    </ol>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-panel" data-day="2">
+    <ol class="timeline">
+      <li class="tl-item reveal"><span class="tl-icon">🏃</span><div class="tl-card"><span class="tl-time">8:00</span><h3>ריצת בוקר · פילאטיס · מסדר בוקר</h3><p>פותחים את היום עם אנרגיה. מי שמעז — קם! 💪</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🙏</span><div class="tl-card"><span class="tl-time">9:00</span><h3>שחרית</h3><p>מתפללים ביחד ויוצאים לדרך.</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">☕</span><div class="tl-card"><h3>ארוחת בוקר בקפה מואיז</h3><p>עם תצפית מרהיבה על הכנרת. נוף שלא נגמר. 🌅</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🚙</span><div class="tl-card"><h3>טיול ג'יפים אתגרי</h3><p>מעלה בני יהודה · נחל סמך · עין דיר עזיז · שביל הגולן, סיום בבית כנסת הקשתות. אבק, אדרנלין ונופים! 🏜️</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🍽️</span><div class="tl-card"><h3>ארוחת ערב בראש פינה</h3><p>במסעדת "ארץ כנען" — סוגרים בגדול.</p></div></li>
+      <li class="tl-item reveal"><span class="tl-icon">🏡</span><div class="tl-card"><h3>חזרה הביתה בשמחה</h3><p>בשיירה, עם המון זיכרונות וחיוך ענק. ❤️</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== PACKING CHECKLIST ===== -->
+<section class="pack-sec" id="pack">
+  <h2 class="sec-title reveal">🎒 מה אתם מביאים?</h2>
+  <p class="pack-sub reveal">סמנו וכל השאר — <b>עלינו!</b> 😎</p>
+  <div class="pack-grid reveal" id="packGrid">
+    <label class="pack-item"><input type="checkbox" data-k="p1"><span class="pi-emoji">📿</span><span>תפילין</span></label>
+    <label class="pack-item"><input type="checkbox" data-k="p2"><span class="pi-emoji">🩳</span><span>בגד ים</span></label>
+    <label class="pack-item"><input type="checkbox" data-k="p3"><span class="pi-emoji">🧖</span><span>מגבת</span></label>
+    <label class="pack-item"><input type="checkbox" data-k="p4"><span class="pi-emoji">🩴</span><span>כפכפים</span></label>
+    <label class="pack-item"><input type="checkbox" data-k="p5"><span class="pi-emoji">👕</span><span>בגדי החלפה</span></label>
+  </div>
+  <div class="pack-bar"><div class="pack-fill" id="packFill"></div></div>
+  <p class="pack-status" id="packStatus">0 / 5 — קדימה לארוז!</p>
+  <p class="pack-note reveal">לאורך כל הטיול: פינוקים, הפתעות וכיף בלי הפסקה. 🍫🥤🎉</p>
+</section>
+
+<!-- ===== FINALE ===== -->
+<footer class="finale">
+  <div class="finale-inner reveal">
+    <h2>נתראה בשיירה 🚙🔥</h2>
+    <p>מחלקת הגנה · מיצד · תמוז תשפ"ז</p>
+    <button class="btn btn-primary" id="boomBtn">🎆 תנו זיקוקים!</button>
+  </div>
+  <p class="credit">נבנה באהבה למחלקה ❤️‍🔥</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
