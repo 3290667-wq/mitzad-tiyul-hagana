@@ -11,7 +11,7 @@
   --ink:#fff;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;direction:rtl}
 body{
   font-family:"Heebo",sans-serif;
   background:var(--bg);
@@ -19,7 +19,13 @@ body{
   overflow-x:hidden;
   position:relative;
   min-height:100vh;
+  direction:rtl;
+  text-align:right;
 }
+/* ===== RTL hardening — Hebrew right-to-left ===== */
+.tl-card,.tl-card h3,.tl-card p{text-align:right}
+.intro-inner,.hero,.countdown-sec,.stats,.pack-sec,.finale,.sec-title{text-align:center}
+b{unicode-bidi:isolate}
 /* deep sunset gradient backdrop */
 body::before{
   content:"";position:fixed;inset:0;z-index:-3;
@@ -74,7 +80,10 @@ body::after{
 }
 #intro.gone{opacity:0;visibility:hidden}
 .intro-inner{text-align:center;padding:24px}
-.intro-spark{font-size:64px;animation:bounce 1.2s infinite}
+.intro-logo{width:min(70vw,300px);height:auto;border-radius:50%;
+  filter:drop-shadow(0 0 30px rgba(255,46,154,.6)) drop-shadow(0 0 60px rgba(123,47,247,.45));
+  animation:float 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-14px) scale(1.02)}}
 @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
 .intro-title{font-family:"Rubik Mono One";font-size:clamp(28px,8vw,64px);
   background:linear-gradient(90deg,var(--cyan),var(--pink),var(--yellow));
@@ -99,6 +108,9 @@ body::after{
 /* ===== HERO ===== */
 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:80px 18px 40px;position:relative}
 .badge-ring{position:relative;padding:30px 22px;max-width:760px}
+.hero-logo{width:min(58vw,240px);height:auto;border-radius:50%;margin-bottom:14px;
+  filter:drop-shadow(0 0 26px rgba(255,122,0,.55)) drop-shadow(0 0 50px rgba(255,0,157,.4));
+  animation:float 3.6s ease-in-out infinite}
 .kicker{font-family:"Secular One";letter-spacing:1px;font-size:clamp(14px,4vw,22px);
   color:var(--cyan);text-shadow:0 0 12px var(--cyan);margin-bottom:10px;animation:flick 3s infinite}
 @keyframes flick{0%,97%,100%{opacity:1}98%{opacity:.4}}
